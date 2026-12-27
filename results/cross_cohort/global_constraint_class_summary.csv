@@ -1,0 +1,3 @@
+cohort,n_pathways,n_strong,fraction_strong,n_weak,fraction_weak,n_indeterminate,fraction_indeterminate
+Adult AML,59,0,0.0,40,0.6779661016949152,19,0.3220338983050847
+Pediatric AML,59,2,0.03389830508474576,29,0.4915254237288136,28,0.4745762711864407
