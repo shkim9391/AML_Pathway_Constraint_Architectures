@@ -1,0 +1,16 @@
+metric,value
+n_shared_pathways,59.0
+spearman_pathway_rank_rho,-0.21087083576855642
+spearman_pathway_rank_pvalue,0.10889977328245158
+spearman_delta_elpd_rho,-0.21087083576855642
+spearman_delta_elpd_pvalue,0.10889977328245158
+n_same_nominal_class,26.0
+proportion_same_nominal_class,0.4406779661016949
+n_shared_OU_supported,13.0
+n_shared_Brownian_supported,0.0
+n_shared_uncertain,13.0
+n_opposite_OU_Brownian,2.0
+n_shared_top_quartile_OU_rank,2.0
+n_both_strict_diagnostic_pass,5.0
+n_both_sampling_pass,33.0
+median_absolute_rank_difference,18.0

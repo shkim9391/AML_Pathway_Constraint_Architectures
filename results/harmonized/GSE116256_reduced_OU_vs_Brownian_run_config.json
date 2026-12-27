@@ -1,0 +1,24 @@
+{
+  "dataset": "GSE116256",
+  "analysis": "harmonized_diagnosis_to_treatment_followup",
+  "documented_relapse": false,
+  "input_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE116256/outputs/25_harmonized_transitions/GSE116256_harmonized_transitions_malignant_ge10.csv",
+  "n_pathways": 59,
+  "n_patients": 5,
+  "n_transitions_per_pathway": 5,
+  "n_chains": 4,
+  "n_cores": 4,
+  "n_tune": 1500,
+  "n_draws": 1000,
+  "target_accept": 0.99,
+  "random_seed": 20260729,
+  "brownian_include_drift": true,
+  "priors": {
+    "mu_prior_sd": 2.0,
+    "theta_prior_sd": 1.0,
+    "sigma_prior_sd": 1.0,
+    "drift_prior_sd": 1.0
+  },
+  "classification_se_multiplier": 1.0,
+  "save_idata": false
+}

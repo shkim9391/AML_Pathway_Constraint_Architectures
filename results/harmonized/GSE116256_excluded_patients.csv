@@ -1,0 +1,12 @@
+patient_id,exclusion_reason,available_samples,available_days,malignant_counts
+AML1012,no_post_diagnosis_sample,AML1012-D0,0.0,856
+AML210A,no_post_diagnosis_sample,AML210A-D0,0.0,464
+AML314,diagnosis_below_malignant_threshold_max_0;followup_below_malignant_threshold_max_0,AML314-D0|AML314-D31,0.0|31.0,0|0
+AML371,diagnosis_below_malignant_threshold_max_0;followup_below_malignant_threshold_max_0,AML371-D0|AML371-D34,0.0|34.0,0|0
+AML419A,no_post_diagnosis_sample,AML419A-D0,0.0,1068
+AML475,followup_below_malignant_threshold_max_1,AML475-D0|AML475-D29,0.0|29.0,308|1
+AML722B,diagnosis_below_malignant_threshold_max_0;followup_below_malignant_threshold_max_0,AML722B-D0|AML722B-D49,0.0|49.0,0|0
+AML870,followup_below_malignant_threshold_max_7,AML870-D0|AML870-D14,0.0|14.0,314|7
+AML916,no_post_diagnosis_sample,AML916-D0,0.0,775
+AML921A,no_post_diagnosis_sample,AML921A-D0,0.0,3378
+AML997,diagnosis_below_malignant_threshold_max_0;followup_below_malignant_threshold_max_0,AML997-D0|AML997-D35,0.0|35.0,0|0

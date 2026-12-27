@@ -1,0 +1,9 @@
+cohort,diagnostic_status,n_pathways,total_pathways,frequency
+Pediatric_AML,strict_pass,45,59,0.7627118644067796
+Pediatric_AML,caution,13,59,0.22033898305084745
+Pediatric_AML,unreliable,1,59,0.01694915254237288
+Pediatric_AML,not_available,0,59,0.0
+Adult_AML,strict_pass,7,59,0.11864406779661017
+Adult_AML,caution,21,59,0.3559322033898305
+Adult_AML,unreliable,31,59,0.5254237288135594
+Adult_AML,not_available,0,59,0.0

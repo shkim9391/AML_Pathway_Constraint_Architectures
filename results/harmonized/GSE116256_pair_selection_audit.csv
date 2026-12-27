@@ -1,0 +1,17 @@
+patient_id,n_patient_samples,n_day0_samples,n_followup_samples,n_eligible_samples,diagnosis_selection,followup_selection,included
+AML1012,1,1,0,1,selected,no_post_diagnosis_sample,False
+AML210A,1,1,0,1,selected,no_post_diagnosis_sample,False
+AML314,2,1,1,0,diagnosis_below_malignant_threshold_max_0,followup_below_malignant_threshold_max_0,False
+AML328,4,1,3,4,selected,selected,True
+AML329,3,1,2,3,selected,selected,True
+AML371,2,1,1,0,diagnosis_below_malignant_threshold_max_0,followup_below_malignant_threshold_max_0,False
+AML419A,1,1,0,1,selected,no_post_diagnosis_sample,False
+AML420B,3,1,2,2,selected,selected,True
+AML475,2,1,1,1,selected,followup_below_malignant_threshold_max_1,False
+AML556,3,1,2,2,selected,selected,True
+AML707B,5,1,4,3,selected,selected,True
+AML722B,2,1,1,0,diagnosis_below_malignant_threshold_max_0,followup_below_malignant_threshold_max_0,False
+AML870,2,1,1,1,selected,followup_below_malignant_threshold_max_7,False
+AML916,1,1,0,1,selected,no_post_diagnosis_sample,False
+AML921A,1,1,0,1,selected,no_post_diagnosis_sample,False
+AML997,2,1,1,0,diagnosis_below_malignant_threshold_max_0,followup_below_malignant_threshold_max_0,False

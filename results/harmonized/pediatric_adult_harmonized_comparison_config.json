@@ -1,0 +1,21 @@
+{
+  "pediatric_results_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/20_GSE235063_reduced_OU_vs_Brownian/malignant_ge20/pediatric_AML_malignant_ge20_pathway_constraint_spectrum.csv",
+  "adult_results_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE116256/outputs/26_reduced_OU_vs_Brownian/GSE116256_reduced_OU_vs_Brownian_results_malignant_ge10.csv",
+  "pediatric_diagnostics_source": "embedded_in_pathway_constraint_spectrum",
+  "pediatric_malignant_threshold": 20,
+  "adult_malignant_threshold": 10,
+  "strict_threshold_harmonization": false,
+  "comparison_scope": "reduced_model_cross_cohort_sensitivity_with_different_malignant_cell_thresholds",
+  "adult_diagnostics_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE116256/outputs/26_reduced_OU_vs_Brownian/GSE116256_reduced_OU_vs_Brownian_diagnostics_malignant_ge10.csv",
+  "expected_n_pathways": 59,
+  "top_rank_fraction": 0.25,
+  "diagnostic_thresholds": {
+    "max_rhat": 1.01,
+    "min_ess_bulk": 100,
+    "min_ess_tail": 100,
+    "max_strict_pareto_k": 0.7,
+    "max_caution_pareto_k": 1.0,
+    "max_divergences": 0
+  },
+  "adult_endpoint_interpretation": "treatment_associated_followup_not_documented_relapse"
+}

@@ -1,0 +1,11 @@
+patient_id,sample_id,harmonized_stage,time_days,expected_n_malignant_cells,observed_n_malignant_cells,count_matches_script23,n_pathways
+AML328,AML328-D0,diagnosis,0.0,693,693,True,59
+AML328,AML328-D171,followup,171.0,161,161,True,59
+AML329,AML329-D0,diagnosis,0.0,253,253,True,59
+AML329,AML329-D37,followup,37.0,16,16,True,59
+AML420B,AML420B-D0,diagnosis,0.0,100,100,True,59
+AML420B,AML420B-D35,followup,35.0,10,10,True,59
+AML556,AML556-D0,diagnosis,0.0,2062,2062,True,59
+AML556,AML556-D31,followup,31.0,15,15,True,59
+AML707B,AML707B-D0,diagnosis,0.0,1370,1370,True,59
+AML707B,AML707B-D41,followup,41.0,13,13,True,59
