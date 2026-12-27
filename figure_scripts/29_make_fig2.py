@@ -45,7 +45,7 @@ conda activate tme_ou
 /Molecular_Pathways_OU_Levy_Model
 
 MPLBACKEND=Agg PYTHONUNBUFFERED=1 \
-29_make_fig2.py
+python 29_make_fig2.py
 """
 
 from pathlib import Path
