@@ -1,0 +1,37 @@
+{
+  "script": "17_build_GSE235063_DX_REL_malignant_pseudobulk.py",
+  "raw_directory": "/Users/seung-hwan.kim/Desktop/Ecotype_OU_Branching/GSE235063/GSE235063_RAW",
+  "manifest_input": "/Users/seung-hwan.kim/Desktop/Ecotype_OU_Branching/GSE235063/GSE235063_RAW/longitudinal_cohort_manifest_processed.csv",
+  "output_directory": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/17_GSE235063_DX_REL_pseudobulk",
+  "normalization": "log2(CPM + 1), calculated from summed malignant-cell raw counts",
+  "malignant_definition": "metadata column Malignant equals 'Malignant', case-insensitive",
+  "n_manifest_dx_rel_samples": 51,
+  "n_retained_samples": 50,
+  "n_output_genes": 28393,
+  "pair_summary": [
+    {
+      "threshold": 10,
+      "eligible_dx_rel_pairs": 22
+    },
+    {
+      "threshold": 20,
+      "eligible_dx_rel_pairs": 22
+    },
+    {
+      "threshold": 50,
+      "eligible_dx_rel_pairs": 21
+    },
+    {
+      "threshold": 100,
+      "eligible_dx_rel_pairs": 21
+    }
+  ],
+  "days_per_month": 30.4375,
+  "outputs": {
+    "counts": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/17_GSE235063_DX_REL_pseudobulk/gse235063_dx_rel_malignant_counts_samples_by_genes.tsv.gz",
+    "log2cpm": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/17_GSE235063_DX_REL_pseudobulk/gse235063_dx_rel_malignant_log2cpm_samples_by_genes.tsv.gz",
+    "sample_metadata": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/17_GSE235063_DX_REL_pseudobulk/gse235063_dx_rel_sample_metadata.csv",
+    "gene_qc": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/17_GSE235063_DX_REL_pseudobulk/gse235063_dx_rel_gene_qc.csv",
+    "processing_log": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/17_GSE235063_DX_REL_pseudobulk/gse235063_dx_rel_processing_log.csv"
+  }
+}

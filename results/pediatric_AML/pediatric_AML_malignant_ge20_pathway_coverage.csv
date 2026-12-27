@@ -1,0 +1,60 @@
+pathway,n_samples_observed,n_patients_observed,n_nonmissing_values,sample_coverage_fraction,retained_for_state_space,category,description,color
+ANGIOGENESIS,49,27,49,1.0,True,Vascular_Stromal_Ecology,Angiogenic growth and vascular remodeling,#BAB0AC
+ANTIGEN_PRESENTATION,49,27,49,1.0,True,Immune_Inflammatory,MHC class I and II antigen processing and presentation,#76B7B2
+AP1_SIGNALING,49,27,49,1.0,True,Oncogenic_Signaling,AP-1 immediate-early transcriptional response,#59A14F
+APOPTOSIS,49,27,49,1.0,True,Stress_Survival,Intrinsic and extrinsic apoptosis machinery,#B279A2
+AUTOPHAGY,49,27,49,1.0,True,Stress_Survival,Macroautophagy and lysosomal recycling,#B279A2
+BCL2_SURVIVAL,49,27,49,1.0,True,Stress_Survival,Anti-apoptotic BCL2-family survival program,#B279A2
+CELL_ADHESION,49,27,49,1.0,True,Invasion_Remodeling,Cell adhesion and integrin signaling,#FF9DA7
+CHROMATIN_REMODELING,49,27,49,1.0,True,Epigenetic_Regulation,ATP-dependent chromatin remodeling,#9C755F
+CXCL12_NICHE,49,27,49,1.0,True,Vascular_Stromal_Ecology,CXCL12-CXCR4 marrow niche interaction,#BAB0AC
+DNA_METHYLATION,49,27,49,1.0,True,Epigenetic_Regulation,DNA methylation and demethylation machinery,#9C755F
+DNA_REPAIR,49,27,49,1.0,True,DNA_Damage_Repair,General DNA repair and genome maintenance,#E15759
+E2F_TARGETS,49,27,49,1.0,True,Cell_Cycle_Proliferation,E2F-driven cell-cycle entry and DNA synthesis,#F28E2B
+ECM_REMODELING,49,27,49,1.0,True,Invasion_Remodeling,Extracellular matrix production and remodeling,#FF9DA7
+EMT,49,27,49,1.0,True,Invasion_Remodeling,Epithelial-to-mesenchymal transition,#FF9DA7
+ENDOTHELIAL_PROGRAM,49,27,49,1.0,True,Vascular_Stromal_Ecology,Endothelial identity and vascular function,#BAB0AC
+FATTY_ACID_OXIDATION,49,27,49,1.0,True,Metabolism,Fatty-acid transport and mitochondrial beta-oxidation,#EDC948
+FATTY_ACID_SYNTHESIS,49,27,49,1.0,True,Metabolism,De novo lipid and fatty-acid synthesis,#EDC948
+FLT3_SIGNALING,49,27,49,1.0,True,Oncogenic_Signaling,FLT3 receptor signaling and downstream activation,#59A14F
+G1S_TRANSITION,49,27,49,1.0,True,Cell_Cycle_Proliferation,G1-to-S phase transition,#F28E2B
+G2M_CHECKPOINT,49,27,49,1.0,True,Cell_Cycle_Proliferation,G2/M checkpoint and mitotic entry,#F28E2B
+GLUTAMINE_METABOLISM,49,27,49,1.0,True,Metabolism,Glutamine uptake and glutaminolysis,#EDC948
+GLYCOLYSIS,49,27,49,1.0,True,Metabolism,Glucose uptake and glycolytic metabolism,#EDC948
+HEAT_SHOCK_RESPONSE,49,27,49,1.0,True,Stress_Survival,Heat-shock and proteotoxic stress response,#B279A2
+HEME_METABOLISM,49,27,49,1.0,True,Metabolism,"Heme synthesis, transport, and utilization",#EDC948
+HISTONE_ACETYLATION,49,27,49,1.0,True,Epigenetic_Regulation,Histone acetylation and deacetylation,#9C755F
+HOMOLOGOUS_RECOMBINATION,49,27,49,1.0,True,DNA_Damage_Repair,Homologous recombination repair,#E15759
+HOXA_MEIS1,49,27,49,1.0,True,Stemness_Differentiation,HOXA-cluster and MEIS1 leukemic self-renewal program,#4C78A8
+HSC_STEMNESS,49,27,49,1.0,True,Stemness_Differentiation,Hematopoietic stem-cell and self-renewal program,#4C78A8
+HYPOXIA,49,27,49,1.0,True,Stress_Survival,Hypoxia-inducible stress adaptation,#B279A2
+IMMUNE_CHECKPOINT,49,27,49,1.0,True,Immune_Inflammatory,Immune-checkpoint and suppressive signaling,#76B7B2
+INFLAMMATORY_RESPONSE,49,27,49,1.0,True,Immune_Inflammatory,Broad inflammatory and innate-immune activation,#76B7B2
+INTERFERON_ALPHA,49,27,49,1.0,True,Immune_Inflammatory,Type I interferon response,#76B7B2
+INTERFERON_GAMMA,49,27,49,1.0,True,Immune_Inflammatory,Type II interferon response and antigen presentation,#76B7B2
+JAK_STAT,49,27,49,1.0,True,Oncogenic_Signaling,JAK-STAT cytokine signaling,#59A14F
+LEUKEMIA_STEM_CELL,49,27,49,1.0,True,Stemness_Differentiation,Leukemia stem-cell-associated survival and persistence,#4C78A8
+MIGRATION_CHEMOTAXIS,49,27,49,1.0,True,Invasion_Remodeling,Cell migration and chemotactic signaling,#FF9DA7
+MISMATCH_REPAIR,49,27,49,1.0,True,DNA_Damage_Repair,DNA mismatch recognition and repair,#E15759
+MITOTIC_SPINDLE,49,27,49,1.0,True,Cell_Cycle_Proliferation,Mitotic spindle assembly and chromosome segregation,#F28E2B
+MONOCYTIC_DIFFERENTIATION,49,27,49,1.0,True,Stemness_Differentiation,Monocytic and macrophage-like differentiation program,#4C78A8
+MYC_TARGETS,49,27,49,1.0,True,Cell_Cycle_Proliferation,MYC-driven biosynthesis and proliferation,#F28E2B
+MYELOID_DIFFERENTIATION,49,27,49,1.0,True,Stemness_Differentiation,Committed myeloid differentiation program,#4C78A8
+NFKB_SIGNALING,49,27,49,1.0,True,Oncogenic_Signaling,Canonical and noncanonical NF-kappaB signaling,#59A14F
+NOTCH_SIGNALING,49,27,49,1.0,True,Oncogenic_Signaling,NOTCH receptor signaling,#59A14F
+ONE_CARBON_METABOLISM,49,27,49,1.0,True,Metabolism,Serine-glycine and one-carbon metabolism,#EDC948
+OXIDATIVE_PHOSPHORYLATION,49,27,49,1.0,True,Metabolism,Mitochondrial electron transport and ATP production,#EDC948
+OXIDATIVE_STRESS,49,27,49,1.0,True,Stress_Survival,Oxidative stress detoxification and NRF2 response,#B279A2
+P53_RESPONSE,49,27,49,1.0,True,DNA_Damage_Repair,"TP53-mediated stress, arrest, and apoptosis response",#E15759
+PI3K_AKT_MTOR,49,27,49,1.0,True,Oncogenic_Signaling,PI3K-AKT-mTOR growth and survival signaling,#59A14F
+PRC2_EZH2,49,27,49,1.0,True,Epigenetic_Regulation,Polycomb repressive complex 2 and H3K27 methylation,#9C755F
+PRIMITIVE_AML,49,27,49,1.0,True,Stemness_Differentiation,Primitive AML blast and progenitor-like state,#4C78A8
+QUIESCENCE,49,27,49,1.0,True,Cell_Cycle_Proliferation,Cellular quiescence and dormancy-associated program,#F28E2B
+RAS_MAPK,49,27,49,1.0,True,Oncogenic_Signaling,RAS-RAF-MEK-ERK signaling,#59A14F
+REPLICATION_STRESS,49,27,49,1.0,True,DNA_Damage_Repair,Replication stress sensing and fork protection,#E15759
+STROMAL_MSC,49,27,49,1.0,True,Vascular_Stromal_Ecology,Mesenchymal stromal-cell program,#BAB0AC
+TGFB_SIGNALING,49,27,49,1.0,True,Oncogenic_Signaling,TGF-beta signaling and transcriptional response,#59A14F
+TNFA_NFKB,49,27,49,1.0,True,Immune_Inflammatory,TNF-alpha-induced NF-kappaB inflammatory response,#76B7B2
+TRANSCRIPTIONAL_ELONGATION,49,27,49,1.0,True,Epigenetic_Regulation,RNA polymerase II elongation and pause release,#9C755F
+UNFOLDED_PROTEIN_RESPONSE,49,27,49,1.0,True,Stress_Survival,Endoplasmic-reticulum stress and unfolded protein response,#B279A2
+WNT_BETA_CATENIN,49,27,49,1.0,True,Oncogenic_Signaling,Canonical WNT and beta-catenin signaling,#59A14F

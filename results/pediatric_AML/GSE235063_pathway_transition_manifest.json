@@ -1,0 +1,58 @@
+{
+  "dataset": "GSE235063",
+  "cohort": "pediatric_AML",
+  "value_column": "activity_z_diagnosis",
+  "time_unit_for_modeling": "months",
+  "days_per_month": 30.4375,
+  "measurement_variance": "bootstrap_se_previous^2 + bootstrap_se_current^2; activity_se used as fallback",
+  "analyses": [
+    {
+      "analysis_name": "malignant_ge10",
+      "minimum_cell_threshold": 10,
+      "n_eligible_samples": 49,
+      "n_state_matrix_samples": 49,
+      "n_retained_pathways": 59,
+      "n_matched_dx_rel_patients": 22,
+      "n_transition_rows": 1298,
+      "n_model_eligible_rows": 1298,
+      "expected_complete_rows": 1298,
+      "complete_patient_pathway_grid": true,
+      "state_matrix_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge10_pathway_state_matrix.csv",
+      "transition_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge10_pathway_transitions.csv",
+      "coverage_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge10_pathway_coverage.csv",
+      "patient_support_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge10_patient_support.csv"
+    },
+    {
+      "analysis_name": "malignant_ge20",
+      "minimum_cell_threshold": 20,
+      "n_eligible_samples": 49,
+      "n_state_matrix_samples": 49,
+      "n_retained_pathways": 59,
+      "n_matched_dx_rel_patients": 22,
+      "n_transition_rows": 1298,
+      "n_model_eligible_rows": 1298,
+      "expected_complete_rows": 1298,
+      "complete_patient_pathway_grid": true,
+      "state_matrix_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge20_pathway_state_matrix.csv",
+      "transition_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge20_pathway_transitions.csv",
+      "coverage_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge20_pathway_coverage.csv",
+      "patient_support_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge20_patient_support.csv"
+    },
+    {
+      "analysis_name": "malignant_ge50",
+      "minimum_cell_threshold": 50,
+      "n_eligible_samples": 48,
+      "n_state_matrix_samples": 48,
+      "n_retained_pathways": 59,
+      "n_matched_dx_rel_patients": 21,
+      "n_transition_rows": 1239,
+      "n_model_eligible_rows": 1239,
+      "expected_complete_rows": 1239,
+      "complete_patient_pathway_grid": true,
+      "state_matrix_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge50_pathway_state_matrix.csv",
+      "transition_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge50_pathway_transitions.csv",
+      "coverage_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge50_pathway_coverage.csv",
+      "patient_support_file": "/Users/seung-hwan.kim/Desktop/Molecular_Pathways_OU_Levy_Model/GSE235063/outputs/19_GSE235063_pathway_transitions/pediatric_AML_malignant_ge50_patient_support.csv"
+    }
+  ]
+}
