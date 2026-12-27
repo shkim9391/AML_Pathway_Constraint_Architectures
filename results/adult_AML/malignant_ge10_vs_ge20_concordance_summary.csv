@@ -1,0 +1,2 @@
+n_shared_pathways,exact_class_agreement,binary_constraint_agreement,theta_spearman_rho,theta_spearman_p,delta_elpd_spearman_rho,delta_elpd_spearman_p
+59,0.6779661016949152,0.711864406779661,0.2837521917007599,0.02941438725991254,0.27001753360607833,0.038615898883049164

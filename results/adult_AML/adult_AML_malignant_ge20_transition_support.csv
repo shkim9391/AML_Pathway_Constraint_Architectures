@@ -1,0 +1,6 @@
+patient_id,sample_previous,sample_current,day_previous,day_current,delta_days,delta_months,stage_previous,stage_current,n_cells_previous,n_cells_current
+AML328,AML328-D0,AML328-D29,0.0,29.0,29.0,0.9527720739219713,diagnosis,treatment,693,1145
+AML328,AML328-D29,AML328-D113,29.0,113.0,84.0,2.759753593429158,treatment,treatment,1145,153
+AML328,AML328-D113,AML328-D171,113.0,171.0,58.0,1.9055441478439425,treatment,treatment,153,161
+AML329,AML329-D0,AML329-D20,0.0,20.0,20.0,0.6570841889117043,diagnosis,treatment,253,259
+AML707B,AML707B-D0,AML707B-D18,0.0,18.0,18.0,0.5913757700205339,diagnosis,treatment,1370,61

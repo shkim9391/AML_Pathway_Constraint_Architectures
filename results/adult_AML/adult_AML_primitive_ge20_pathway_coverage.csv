@@ -1,0 +1,60 @@
+pathway,n_samples_observed,n_patients_observed,n_nonmissing_values,sample_coverage_fraction,retained_for_state_space,category,description,color,zero_variance_after_filtering
+ANGIOGENESIS,16,11,16,1.0,True,Vascular_Stromal_Ecology,Angiogenic growth and vascular remodeling,#BAB0AC,False
+ANTIGEN_PRESENTATION,16,11,16,1.0,True,Immune_Inflammatory,MHC class I and II antigen processing and presentation,#76B7B2,False
+AP1_SIGNALING,16,11,16,1.0,True,Oncogenic_Signaling,AP-1 immediate-early transcriptional response,#59A14F,False
+APOPTOSIS,16,11,16,1.0,True,Stress_Survival,Intrinsic and extrinsic apoptosis machinery,#B279A2,False
+AUTOPHAGY,16,11,16,1.0,True,Stress_Survival,Macroautophagy and lysosomal recycling,#B279A2,False
+BCL2_SURVIVAL,16,11,16,1.0,True,Stress_Survival,Anti-apoptotic BCL2-family survival program,#B279A2,False
+CELL_ADHESION,16,11,16,1.0,True,Invasion_Remodeling,Cell adhesion and integrin signaling,#FF9DA7,False
+CHROMATIN_REMODELING,16,11,16,1.0,True,Epigenetic_Regulation,ATP-dependent chromatin remodeling,#9C755F,False
+CXCL12_NICHE,16,11,16,1.0,True,Vascular_Stromal_Ecology,CXCL12-CXCR4 marrow niche interaction,#BAB0AC,False
+DNA_METHYLATION,16,11,16,1.0,True,Epigenetic_Regulation,DNA methylation and demethylation machinery,#9C755F,False
+DNA_REPAIR,16,11,16,1.0,True,DNA_Damage_Repair,General DNA repair and genome maintenance,#E15759,False
+E2F_TARGETS,16,11,16,1.0,True,Cell_Cycle_Proliferation,E2F-driven cell-cycle entry and DNA synthesis,#F28E2B,False
+ECM_REMODELING,16,11,16,1.0,True,Invasion_Remodeling,Extracellular matrix production and remodeling,#FF9DA7,False
+EMT,16,11,16,1.0,True,Invasion_Remodeling,Epithelial-to-mesenchymal transition,#FF9DA7,False
+ENDOTHELIAL_PROGRAM,16,11,16,1.0,True,Vascular_Stromal_Ecology,Endothelial identity and vascular function,#BAB0AC,False
+FATTY_ACID_OXIDATION,16,11,16,1.0,True,Metabolism,Fatty-acid transport and mitochondrial beta-oxidation,#EDC948,False
+FATTY_ACID_SYNTHESIS,16,11,16,1.0,True,Metabolism,De novo lipid and fatty-acid synthesis,#EDC948,False
+FLT3_SIGNALING,16,11,16,1.0,True,Oncogenic_Signaling,FLT3 receptor signaling and downstream activation,#59A14F,False
+G1S_TRANSITION,16,11,16,1.0,True,Cell_Cycle_Proliferation,G1-to-S phase transition,#F28E2B,False
+G2M_CHECKPOINT,16,11,16,1.0,True,Cell_Cycle_Proliferation,G2/M checkpoint and mitotic entry,#F28E2B,False
+GLUTAMINE_METABOLISM,16,11,16,1.0,True,Metabolism,Glutamine uptake and glutaminolysis,#EDC948,False
+GLYCOLYSIS,16,11,16,1.0,True,Metabolism,Glucose uptake and glycolytic metabolism,#EDC948,False
+HEAT_SHOCK_RESPONSE,16,11,16,1.0,True,Stress_Survival,Heat-shock and proteotoxic stress response,#B279A2,False
+HEME_METABOLISM,16,11,16,1.0,True,Metabolism,"Heme synthesis, transport, and utilization",#EDC948,False
+HISTONE_ACETYLATION,16,11,16,1.0,True,Epigenetic_Regulation,Histone acetylation and deacetylation,#9C755F,False
+HOMOLOGOUS_RECOMBINATION,16,11,16,1.0,True,DNA_Damage_Repair,Homologous recombination repair,#E15759,False
+HOXA_MEIS1,16,11,16,1.0,True,Stemness_Differentiation,HOXA-cluster and MEIS1 leukemic self-renewal program,#4C78A8,False
+HSC_STEMNESS,16,11,16,1.0,True,Stemness_Differentiation,Hematopoietic stem-cell and self-renewal program,#4C78A8,False
+HYPOXIA,16,11,16,1.0,True,Stress_Survival,Hypoxia-inducible stress adaptation,#B279A2,False
+IMMUNE_CHECKPOINT,16,11,16,1.0,True,Immune_Inflammatory,Immune-checkpoint and suppressive signaling,#76B7B2,False
+INFLAMMATORY_RESPONSE,16,11,16,1.0,True,Immune_Inflammatory,Broad inflammatory and innate-immune activation,#76B7B2,False
+INTERFERON_ALPHA,16,11,16,1.0,True,Immune_Inflammatory,Type I interferon response,#76B7B2,False
+INTERFERON_GAMMA,16,11,16,1.0,True,Immune_Inflammatory,Type II interferon response and antigen presentation,#76B7B2,False
+JAK_STAT,16,11,16,1.0,True,Oncogenic_Signaling,JAK-STAT cytokine signaling,#59A14F,False
+LEUKEMIA_STEM_CELL,16,11,16,1.0,True,Stemness_Differentiation,Leukemia stem-cell-associated survival and persistence,#4C78A8,False
+MIGRATION_CHEMOTAXIS,16,11,16,1.0,True,Invasion_Remodeling,Cell migration and chemotactic signaling,#FF9DA7,False
+MISMATCH_REPAIR,16,11,16,1.0,True,DNA_Damage_Repair,DNA mismatch recognition and repair,#E15759,False
+MITOTIC_SPINDLE,16,11,16,1.0,True,Cell_Cycle_Proliferation,Mitotic spindle assembly and chromosome segregation,#F28E2B,False
+MONOCYTIC_DIFFERENTIATION,16,11,16,1.0,True,Stemness_Differentiation,Monocytic and macrophage-like differentiation program,#4C78A8,False
+MYC_TARGETS,16,11,16,1.0,True,Cell_Cycle_Proliferation,MYC-driven biosynthesis and proliferation,#F28E2B,False
+MYELOID_DIFFERENTIATION,16,11,16,1.0,True,Stemness_Differentiation,Committed myeloid differentiation program,#4C78A8,False
+NFKB_SIGNALING,16,11,16,1.0,True,Oncogenic_Signaling,Canonical and noncanonical NF-kappaB signaling,#59A14F,False
+NOTCH_SIGNALING,16,11,16,1.0,True,Oncogenic_Signaling,NOTCH receptor signaling,#59A14F,False
+ONE_CARBON_METABOLISM,16,11,16,1.0,True,Metabolism,Serine-glycine and one-carbon metabolism,#EDC948,False
+OXIDATIVE_PHOSPHORYLATION,16,11,16,1.0,True,Metabolism,Mitochondrial electron transport and ATP production,#EDC948,False
+OXIDATIVE_STRESS,16,11,16,1.0,True,Stress_Survival,Oxidative stress detoxification and NRF2 response,#B279A2,False
+P53_RESPONSE,16,11,16,1.0,True,DNA_Damage_Repair,"TP53-mediated stress, arrest, and apoptosis response",#E15759,False
+PI3K_AKT_MTOR,16,11,16,1.0,True,Oncogenic_Signaling,PI3K-AKT-mTOR growth and survival signaling,#59A14F,False
+PRC2_EZH2,16,11,16,1.0,True,Epigenetic_Regulation,Polycomb repressive complex 2 and H3K27 methylation,#9C755F,False
+PRIMITIVE_AML,16,11,16,1.0,True,Stemness_Differentiation,Primitive AML blast and progenitor-like state,#4C78A8,False
+QUIESCENCE,16,11,16,1.0,True,Cell_Cycle_Proliferation,Cellular quiescence and dormancy-associated program,#F28E2B,False
+RAS_MAPK,16,11,16,1.0,True,Oncogenic_Signaling,RAS-RAF-MEK-ERK signaling,#59A14F,False
+REPLICATION_STRESS,16,11,16,1.0,True,DNA_Damage_Repair,Replication stress sensing and fork protection,#E15759,False
+STROMAL_MSC,16,11,16,1.0,True,Vascular_Stromal_Ecology,Mesenchymal stromal-cell program,#BAB0AC,False
+TGFB_SIGNALING,16,11,16,1.0,True,Oncogenic_Signaling,TGF-beta signaling and transcriptional response,#59A14F,False
+TNFA_NFKB,16,11,16,1.0,True,Immune_Inflammatory,TNF-alpha-induced NF-kappaB inflammatory response,#76B7B2,False
+TRANSCRIPTIONAL_ELONGATION,16,11,16,1.0,True,Epigenetic_Regulation,RNA polymerase II elongation and pause release,#9C755F,False
+UNFOLDED_PROTEIN_RESPONSE,16,11,16,1.0,True,Stress_Survival,Endoplasmic-reticulum stress and unfolded protein response,#B279A2,False
+WNT_BETA_CATENIN,16,11,16,1.0,True,Oncogenic_Signaling,Canonical WNT and beta-catenin signaling,#59A14F,False

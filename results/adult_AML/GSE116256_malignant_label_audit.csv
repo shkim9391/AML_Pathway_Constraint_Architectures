@@ -1,0 +1,4 @@
+source_column,published_malignant_label,malignant_status,n_cells,fraction_of_all_cells
+PredictionRefined,normal,non_malignant,16090,0.5238994529825476
+PredictionRefined,malignant,malignant,13489,0.43920942953894243
+PredictionRefined,unclear,unknown,1133,0.03689111747851003

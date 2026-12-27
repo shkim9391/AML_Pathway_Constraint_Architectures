@@ -1,0 +1,46 @@
+column,dtype,n_unique,example_values
+AlignedToGenome,int64,23947,18329 | 63659 | 28600 | 29874 | 17136 | 51466 | 14938 | 45082 | 51291 | 14587
+AlignedToTranscriptome,int64,21088,14531 | 43073 | 17200 | 23273 | 12459 | 37700 | 10455 | 36843 | 39665 | 11502
+CellType,category,21,GMP | GMP-like | Prog-like | ProMono-like | HSC-like | cDC-like | Mono-like | earlyEry | Mono | Prog
+CyclingBinary,category,2,no | yes
+CyclingScore,float64,2636,-0.49 | -0.484 | -0.557 | -0.581 | -0.222 | 0.527 | -0.386 | -0.722 | 0.204 | -0.233
+MutTranscripts,category,820,NRAS.G13D/10158 | KRAS.G13D/4105 | KRAS.G13D/51 | NRAS.G13D/913 | NRAS.G13D/1555 | SF3A1.G478S/70508 | NRAS.G13D/613 | SF3A1.G478S/139 | NRAS.G13D/14837 | NRAS.G13D/6859
+NanoporeTranscripts,category,238,FLT3.ITDwt/764 | FLT3.ITD/11 | FLT3.ITDwt/247 | FLT3.ITD/108 | FLT3.ITDwt/338 | TP53.Q144P/388.P152wt/413 | FLT3.ITDwt/18 | FLT3.ITDwt/11 | TP53.Q144wt/170.P152R/184 | FLT3.ITDwt/17
+NumberOfGenes,int64,2546,670 | 1713 | 853 | 976 | 744 | 1416 | 638 | 1433 | 1203 | 667
+NumberOfReads,int64,25301,25292 | 85496 | 35481 | 39408 | 22632 | 67767 | 19245 | 59107 | 64919 | 19221
+PredictionRF2,category,2,normal | malignant
+PredictionRefined,category,3,normal | malignant | unclear
+Score_B,float64,452,0.034 | 0.03 | 0.037 | 0.016 | 0.04 | 0.054 | 0.193 | 0.026 | 0.02 | 0.039
+Score_CTL,float64,458,0.086 | 0.049 | 0.02 | 0.064 | 0.056 | 0.058 | 0.038 | 0.037 | 0.028 | 0.017
+Score_GMP,float64,482,0.13 | 0.27 | 0.078 | 0.159 | 0.065 | 0.246 | 0.168 | 0.057 | 0.178 | 0.253
+Score_HSC,float64,341,0.091 | 0.058 | 0.111 | 0.013 | 0.088 | 0.036 | 0.098 | 0.129 | 0.06 | 0.012
+Score_Mono,float64,790,0.027 | 0.029 | 0.045 | 0.171 | 0.05 | 0.053 | 0.022 | 0.023 | 0.021 | 0.086
+Score_NK,float64,717,0.033 | 0.052 | 0.026 | 0.019 | 0.056 | 0.025 | 0.04 | 0.008 | 0.014 | 0.01
+Score_Plasma,float64,707,0.019 | 0.014 | 0.033 | 0.013 | 0.024 | 0.009 | 0.016 | 0.028 | 0.015 | 0.01
+Score_ProB,float64,236,0.068 | 0.035 | 0.071 | 0.003 | 0.075 | 0.039 | 0.046 | 0.057 | 0.024 | 0.03
+Score_ProMono,float64,596,0.029 | 0.116 | 0.039 | 0.411 | 0.062 | 0.211 | 0.067 | 0.038 | 0.061 | 0.174
+Score_Prog,float64,354,0.125 | 0.091 | 0.118 | 0.017 | 0.105 | 0.067 | 0.145 | 0.117 | 0.108 | 0.092
+Score_T,float64,644,0.106 | 0.059 | 0.051 | 0.017 | 0.089 | 0.028 | 0.043 | 0.032 | 0.039 | 0.018
+Score_cDC,float64,496,0.05 | 0.039 | 0.082 | 0.104 | 0.083 | 0.11 | 0.036 | 0.106 | 0.061 | 0.065
+Score_earlyEry,float64,435,0.119 | 0.066 | 0.164 | 0.025 | 0.118 | 0.064 | 0.115 | 0.043 | 0.207 | 0.086
+Score_lateEry,float64,743,0.028 | 0.011 | 0.055 | 0.005 | 0.019 | 0.02 | 0.034 | 0.006 | 0.041 | 0.015
+Score_pDC,float64,285,0.055 | 0.044 | 0.041 | 0.007 | 0.062 | 0.019 | 0.026 | 0.097 | 0.042 | 0.025
+TranscriptomeUMIs,int64,6165,1464 | 4810 | 2305 | 2266 | 1561 | 3572 | 1297 | 3886 | 2719 | 1572
+WtTranscripts,category,2113,KRAS.wt/27748 | KRAS.wt/16882 | KRAS.wt/441 | KRAS.wt/72743 | KRAS.wt/9837 | KRAS.wt/1341 | KRAS.wt/788 | KRAS.wt/8389 | KRAS.wt/282 | KRAS.wt/28419
+cohort,category,1,adult_AML
+dataset,category,1,GSE116256
+day,float64,15,0.0 | 31.0 | 29.0 | 113.0 | 171.0 | 20.0 | 37.0 | 34.0 | 14.0 | 35.0
+is_cell_line,bool,1,False
+n_genes_by_counts,int32,2591,670 | 1707 | 849 | 975 | 742 | 1411 | 636 | 1422 | 1202 | 667
+original_barcode,str,30712,AML1012-D0_AAAAAGTTACGT | AML1012-D0_AAAACACCAATC | AML1012-D0_AAAATAGCCTTT | AML1012-D0_AAACATTAAACG | AML1012-D0_AAACCACGTGCN | AML1012-D0_AAACGCTGGAAN | AML1012-D0_AAACTGGTACTA | AML1012-D0_AAACTTGCCCGT | AML1012-D0_AAATGAAAGTCC | AML1012-D0_AAATGTACGGTA
+patient_id,category,16,AML1012 | AML210A | AML314 | AML328 | AML329 | AML371 | AML419A | AML420B | AML475 | AML556
+pct_counts_mt,float32,23770,2.0491803 | 4.101603 | 3.9113429 | 2.5165563 | 3.463759 | 1.9904683 | 2.6275115 | 0.8262329 | 2.3914642 | 1.908397
+pct_counts_ribo,float32,29671,35.10929 | 24.963566 | 20.295523 | 23.178808 | 31.815266 | 32.884777 | 28.207108 | 31.758326 | 25.31273 | 38.16794
+sample_id,category,35,AML1012-D0 | AML210A-D0 | AML314-D0 | AML314-D31 | AML328-D0 | AML328-D29 | AML328-D113 | AML328-D171 | AML329-D0 | AML329-D20
+sample_source,category,1,patient
+stage,category,2,diagnosis | treatment
+time_months,float64,15,0.0 | 1.0184804928131417 | 0.9527720739219713 | 3.7125256673511293 | 5.618069815195072 | 0.6570841889117043 | 1.215605749486653 | 1.1170431211498972 | 0.459958932238193 | 1.1498973305954825
+time_years,float64,15,0.0 | 0.08487337440109514 | 0.07939767282683094 | 0.30937713894592744 | 0.4681724845995893 | 0.05475701574264202 | 0.10130047912388775 | 0.09308692676249145 | 0.038329911019849415 | 0.09582477754962354
+total_counts,float32,6197,1464.0 | 4803.0 | 2301.0 | 2265.0 | 1559.0 | 3567.0 | 1294.0 | 3873.0 | 2718.0 | 1572.0
+total_counts_mt,float32,341,30.0 | 197.0 | 90.0 | 57.0 | 54.0 | 71.0 | 34.0 | 32.0 | 65.0 | 50.0
+total_counts_ribo,float32,2895,514.0 | 1199.0 | 467.0 | 525.0 | 496.0 | 1173.0 | 365.0 | 1230.0 | 688.0 | 600.0

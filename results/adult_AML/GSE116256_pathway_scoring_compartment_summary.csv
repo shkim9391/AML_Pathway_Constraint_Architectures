@@ -1,0 +1,4 @@
+compartment,n_cells,n_samples_with_any_cells,n_patients_with_any_cells,n_pathways_scored,n_samples_ge_5_cells,n_samples_ge_10_cells,n_samples_ge_20_cells,n_samples_ge_50_cells
+malignant,13489,26,12,59,23,21,17,17
+primitive,7455,23,12,59,20,17,16,16
+all_cells,30712,35,16,59,35,35,35,35

@@ -1,0 +1,13 @@
+patient_id,n_samples,n_timepoints,first_day,last_day,first_time_months,last_time_months,followup_days,followup_months,has_2plus_timepoints,has_3plus_timepoints
+AML328,4,4,0.0,171.0,0.0,5.618069815195072,171.0,5.618069815195072,True,True
+AML329,2,2,0.0,20.0,0.0,0.6570841889117043,20.0,0.6570841889117043,True,False
+AML707B,2,2,0.0,18.0,0.0,0.5913757700205339,18.0,0.5913757700205339,True,False
+AML1012,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML210A,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML419A,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML420B,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML475,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML556,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML870,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML916,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
+AML921A,1,1,0.0,0.0,0.0,0.0,0.0,0.0,False,False
