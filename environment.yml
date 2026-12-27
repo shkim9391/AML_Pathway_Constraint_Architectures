@@ -1,0 +1,27 @@
+# Draft environment based on the molecular_bayes development environment.
+# Resolve and test before release; export exact installed versions after
+# verifying all manuscript-generating scripts.
+name: molecular_bayes
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - "pymc>=6,<7"
+  - "arviz>=1,<2"
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - scanpy
+  - anndata
+  - h5py
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - pyarrow
+  - openpyxl
+  - tabulate
+  - pyyaml
+  - tqdm

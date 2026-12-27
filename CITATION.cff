@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript and this repository. Publication details will be added when available."
+type: software
+title: "Pathway-resolved stochastic dynamics reveal distinct constraint architectures in pediatric and adult acute myeloid leukemia"
+authors:
+  - family-names: Kim
+    given-names: Seung-Hwan
+    affiliation: "Department of Biology, Fisher College, Boston, MA, USA"
+repository-code: "https://github.com/shkim9391/AML_Pathway_Constraint_Architectures"
+abstract: "Computational workflow for comparing pathway-specific Ornstein–Uhlenbeck and Brownian dynamics in longitudinal pediatric and adult acute myeloid leukemia, assessing cross-cohort constraint architecture, and prioritizing shared dynamical candidates."
+keywords:
+  - acute myeloid leukemia
+  - cancer evolution
+  - stochastic dynamics
+  - Ornstein-Uhlenbeck process
+  - pathway activity
+  - single-cell transcriptomics
+  - systems biology
