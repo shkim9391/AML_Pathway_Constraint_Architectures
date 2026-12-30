@@ -1,0 +1,12 @@
+{
+  "analysis": "pediatric_PSIS_adult_exact_LOO_sensitivity",
+  "complete": true,
+  "adult_exact_run_config_sha256": "4a0021a1dc8971d215dc45c8d171aeaec083f81ae2c581c68c636ed2a08b5330",
+  "adult_psis_run_config_sha256": "475ead4522f17466f82af5daa82742c2affb330c6d1582eaed1e0654b1b0b50f",
+  "pediatric_run_config_sha256": "00d6e822187f62628a17f19af84fdc62e905ef51245729e359606ccd4a04fc0d",
+  "comparison_sha256": "4612d893b318d34ce533a05702a56d5a774c0b642bd7e00a92cfa74d1a8a2fab",
+  "candidate_sha256": "02efe5418101375e712a88790ad6e639aef07b7b5625790d1545b414fc9c252d",
+  "diagnostic_gate": "pediatric strict PSIS + adult all 10 exact-refit sampling diagnostics",
+  "ranking": "Descriptive arithmetic mean of summed cohort ELPD differences; different n, per-patient values also reported.",
+  "interpretation_boundary": "Fixed diagnosis scaling; conditional held-out transition prediction. Different sample sizes and clinical endpoints. Not direct relapse replication."
+}

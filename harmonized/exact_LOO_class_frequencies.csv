@@ -1,0 +1,10 @@
+cohort,evidence_class,n_pathways
+pediatric,OU_supported,25
+pediatric,Brownian_supported,3
+pediatric,uncertain,31
+adult,OU_supported,33
+adult,Brownian_supported,0
+adult,uncertain,26
+adult_psis,OU_supported,31
+adult_psis,Brownian_supported,0
+adult_psis,uncertain,28
