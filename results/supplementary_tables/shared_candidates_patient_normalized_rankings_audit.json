@@ -1,0 +1,21 @@
+{
+  "source": "Completed hash-verified Step 27b comparison",
+  "input_sha256": {
+    "pediatric_adult_exact_LOO_pathway_comparison.csv": "4612d893b318d34ce533a05702a56d5a774c0b642bd7e00a92cfa74d1a8a2fab",
+    "pediatric_adult_exact_LOO_shared_candidates.csv": "02efe5418101375e712a88790ad6e639aef07b7b5625790d1545b414fc9c252d",
+    "exact_LOO_comparison_config.json": "a8f4eb4514e5963251f9dac073501c147cff9ba22c757bf158198a0e88649b4d"
+  },
+  "n_pathways": 59,
+  "n_positive_both": 42,
+  "n_nominal_shared": 12,
+  "n_diagnostic_qualified": 10,
+  "n_pediatric": 22,
+  "n_adult": 5,
+  "normalization": "0.5 * (pediatric_delta_elpd/22 + adult_delta_elpd/5)",
+  "normalized_tie_break": "minimum per-patient ELPD descending, then pathway identifier ascending",
+  "descriptive_rank_spearman_rho": 0.8391608391608393,
+  "top_normalized_candidate": "IMMUNE_CHECKPOINT",
+  "top_normalized_diagnostic_qualified_candidate": "NFKB_SIGNALING",
+  "csv_sha256": "8a3dd2be929bad2d502f842e7ac887bbbe96b0c86a7553f52f8c71cbd70ea1b5",
+  "markdown_sha256": "76043f3cb8747486664be8ae3443b39620f8c6a6b6d9809fc8438a3af1b3102e"
+}
