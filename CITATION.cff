@@ -1,4 +1,5 @@
 cff-version: 1.2.0
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25820724.svg)](https://doi.org/10.5281/zenodo.25820724)
 message: "If you use this software, please cite the associated manuscript and this repository. Publication details will be added when available."
 type: software
 title: "Pathway-resolved stochastic dynamics reveal distinct constraint architectures in pediatric and adult acute myeloid leukemia"
