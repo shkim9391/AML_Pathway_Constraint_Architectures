@@ -1,4 +1,5 @@
 [README.md](https://github.com/user-attachments/files/36901570/README.md)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25820724.svg)](https://doi.org/10.5281/zenodo.25820724)
 # Pathway Constraint Architectures in AML
 
 **Pathway-resolved stochastic dynamics reveal distinct constraint architectures in pediatric and adult acute myeloid leukemia**
